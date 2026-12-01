@@ -19,79 +19,79 @@
                 {
                     "title":"Long Story Short",
                     "credits":"Peter Mayer",
-                    "previewMP3":"lss/01.mp3",
+                    "previewMP3":"LSS/01.mp3",
                     "lyrics":true
                 },
                 {
                     "title":"Barefoot Children in the Rain",
                     "credits":"Jimmy Buffett/Peter Mayer/Roger Guth/Jay Oliver/Russ Kunkel",
-                    "previewMP3":"lss/02.mp3",
+                    "previewMP3":"LSS/02.mp3",
                     "lyrics":false
                 },
                 {
                     "title":"Wrong Place",
                     "credits":"Brendan Mayer",
-                    "previewMP3":"lss/03.mp3",
+                    "previewMP3":"LSS/03.mp3",
                     "lyrics":false
                 },
                 {
                     "title":"Home Again",
                     "credits":"Brendan Mayer/Mac McAnally/Peter Mayer",
-                    "previewMP3":"lss/04.mp3",
+                    "previewMP3":"LSS/04.mp3",
                     "lyrics":true
                 },
                 {
                     "title":"Into the Night",
                     "credits":"Peter Mayer/Brendan Mayer/Roger Guth",
-                    "previewMP3":"lss/05.mp3",
+                    "previewMP3":"LSS/05.mp3",
                     "lyrics":true
                 },
                 {
                     "title":"Ghost of a Son",
                     "credits":"Peter Mayer",
-                    "previewMP3":"lss/06.mp3",
+                    "previewMP3":"LSS/06.mp3",
                     "lyrics":true
                 },
                 {
                     "title":"Starting With You",
                     "credits":"Brendan Mayer/Aaron Scherz",
-                    "previewMP3":"lss/07.mp3",
+                    "previewMP3":"LSS/07.mp3",
                     "lyrics":false
                 },
                 {
                     "title":"Sweet Goodbye",
                     "credits":"Peter Mayer/Brendan Mayer/Roger Guth",
-                    "previewMP3":"lss/08.mp3",
+                    "previewMP3":"LSS/08.mp3",
                     "lyrics":true
                 },
                 {
                     "title":"The Boxer",
                     "credits":"Paul Simon",
-                    "previewMP3":"lss/09.mp3",
+                    "previewMP3":"LSS/09.mp3",
                     "lyrics":false
                 },
                 {
                     "title":"Inside Out",
                     "credits":"Peter Mayer/Brendan Mayer/Roger Guth",
-                    "previewMP3":"lss/10.mp3",
+                    "previewMP3":"LSS/10.mp3",
                     "lyrics":true
                 },
                 {
                     "title":"La Casa Cayo Hueso",
                     "credits":"Peter Mayer/Scott Kirby",
-                    "previewMP3":"lss/11.mp3",
+                    "previewMP3":"LSS/11.mp3",
                     "lyrics":true
                 },
                 {
                     "title":"Same River Twice",
                     "credits":"Peter Mayer/Brendan Mayer/Roger Guth",
-                    "previewMP3":"lss/12.mp3",
+                    "previewMP3":"LSS/12.mp3",
                     "lyrics":true
                 },
                 {
                     "title":"Copperline",
                     "credits":"James Taylor/Reynolds Price",
-                    "previewMP3":"lss/13.mp3",
+                    "previewMP3":"LSS/13.mp3",
                     "lyrics":false
                 }
                 
@@ -118,7 +118,7 @@
                 {
                     "title":"Getaway Car",
                     "credits":"",
-                    "previewMP3":"gc/01.mp3",
+                    "previewMP3":"GC/01.mp3",
                     "lyrics":false
                 },
                 {
@@ -142,7 +142,7 @@
                 {
                     "title":"Winding",
                     "credits":"",
-                    "previewMP3":"gc/05.mp3",
+                    "previewMP3":"GC/05.mp3",
                     "lyrics":false
                 },
                 {
