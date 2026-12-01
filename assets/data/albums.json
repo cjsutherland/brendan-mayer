@@ -1,0 +1,167 @@
+{
+    "albums": [
+        
+
+        {
+            "title":"Long Story Short",
+            "subtitle":"",
+            "year":"2017",
+            "artist":"Peter Mayer and Brendan Mayer",
+            "label":"Little Flock Music, LLC.",
+            "number":"LFM1016",
+            "upc":"741378101622",
+            "shopURL":"http://www.littleflockmusic.com/product.asp?ID=PM-LSS-CD",
+            "itunesURL":"https://itunes.apple.com/us/album/long-story-short/1292368945",
+            "amazonURL":"https://www.amazon.com/Story-Short-Peter-Mayer-Brendan/dp/B07665M9C7/ref=sr_1_1?s=dmusic&ie=UTF8&qid=1527704440&sr=1-1-mp3-albums-bar-strip-0&keywords=brendan+mayer",
+            "spotifyURL":"https://open.spotify.com/album/6VyKkbqSpi6VETKgbBjdsh",
+            "coverImage":"lss.jpg",
+            "tracks": [
+                {
+                    "title":"Long Story Short",
+                    "credits":"Peter Mayer",
+                    "previewMP3":"lss/01.mp3",
+                    "lyrics":true
+                },
+                {
+                    "title":"Barefoot Children in the Rain",
+                    "credits":"Jimmy Buffett/Peter Mayer/Roger Guth/Jay Oliver/Russ Kunkel",
+                    "previewMP3":"lss/02.mp3",
+                    "lyrics":false
+                },
+                {
+                    "title":"Wrong Place",
+                    "credits":"Brendan Mayer",
+                    "previewMP3":"lss/03.mp3",
+                    "lyrics":false
+                },
+                {
+                    "title":"Home Again",
+                    "credits":"Brendan Mayer/Mac McAnally/Peter Mayer",
+                    "previewMP3":"lss/04.mp3",
+                    "lyrics":true
+                },
+                {
+                    "title":"Into the Night",
+                    "credits":"Peter Mayer/Brendan Mayer/Roger Guth",
+                    "previewMP3":"lss/05.mp3",
+                    "lyrics":true
+                },
+                {
+                    "title":"Ghost of a Son",
+                    "credits":"Peter Mayer",
+                    "previewMP3":"lss/06.mp3",
+                    "lyrics":true
+                },
+                {
+                    "title":"Starting With You",
+                    "credits":"Brendan Mayer/Aaron Scherz",
+                    "previewMP3":"lss/07.mp3",
+                    "lyrics":false
+                },
+                {
+                    "title":"Sweet Goodbye",
+                    "credits":"Peter Mayer/Brendan Mayer/Roger Guth",
+                    "previewMP3":"lss/08.mp3",
+                    "lyrics":true
+                },
+                {
+                    "title":"The Boxer",
+                    "credits":"Paul Simon",
+                    "previewMP3":"lss/09.mp3",
+                    "lyrics":false
+                },
+                {
+                    "title":"Inside Out",
+                    "credits":"Peter Mayer/Brendan Mayer/Roger Guth",
+                    "previewMP3":"lss/10.mp3",
+                    "lyrics":true
+                },
+                {
+                    "title":"La Casa Cayo Hueso",
+                    "credits":"Peter Mayer/Scott Kirby",
+                    "previewMP3":"lss/11.mp3",
+                    "lyrics":true
+                },
+                {
+                    "title":"Same River Twice",
+                    "credits":"Peter Mayer/Brendan Mayer/Roger Guth",
+                    "previewMP3":"lss/12.mp3",
+                    "lyrics":true
+                },
+                {
+                    "title":"Copperline",
+                    "credits":"James Taylor/Reynolds Price",
+                    "previewMP3":"lss/13.mp3",
+                    "lyrics":false
+                }
+                
+                
+            ]
+        }, 
+        
+
+
+        {
+            "title":"The Getaway Car",
+            "subtitle":"",
+            "year":"2016",
+            "artist":"Brendan Mayer",
+            "label":"Mailboat Records",
+            "number":"",
+            "upc":"",
+            "itunesURL":"https://itunes.apple.com/us/album/the-getaway-car-ep/930269961",
+            "amazonURL":"https://www.amazon.com/Getaway-Car-EP-Brendan-Mayer/dp/B00OJXAQSK/ref=sr_1_1?s=music&ie=UTF8&qid=1527704527&sr=1-1&keywords=brendan+mayer&dpID=51exO7Iut5L&preST=_SX300_QL70_&dpSrc=srch",
+            "shopURL":"https://www.mailboatrecords.com/the-getaway-car-ep-brendan-mayer-94.html",
+            "spotifyURL":"",
+            "coverImage":"gc.jpg",
+            "tracks": [
+                {
+                    "title":"Getaway Car",
+                    "credits":"",
+                    "previewMP3":"gc/01.mp3",
+                    "lyrics":false
+                },
+                {
+                    "title":"Figure It Out",
+                    "credits":"",
+                    "previewMP3":"",
+                    "lyrics":false
+                },
+                {
+                    "title":"Wake Up",
+                    "credits":"",
+                    "previewMP3":"",
+                    "lyrics":false
+                },
+                {
+                    "title":"Don't Count On Feeling This Way Forever",
+                    "credits":"",
+                    "previewMP3":"",
+                    "lyrics":false
+                },
+                {
+                    "title":"Winding",
+                    "credits":"",
+                    "previewMP3":"gc/05.mp3",
+                    "lyrics":false
+                },
+                {
+                    "title":"Something to Say (Live)",
+                    "credits":"",
+                    "previewMP3":"",
+                    "lyrics":false
+                }
+                
+                
+                
+                
+                
+                
+            ]
+        } 
+        
+
+        
+        
+    ]
+}

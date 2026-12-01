@@ -1,0 +1,73 @@
+{
+  "_howToEdit": [
+    "This file controls the videos shown in the Projects grid. Edit it by hand.",
+    "",
+    "id        The YouTube video ID: the part after 'v=' in the watch URL.",
+    "          https://www.youtube.com/watch?v=-8OAHd2nmLI  ->  -8OAHd2nmLI",
+    "title     Shown when you hover the tile. You can reword these freely.",
+    "subtitle  Small line under the title. Use \"\" to leave it blank.",
+    "thumbnail Optional. Omit it and YouTube's own thumbnail is used.",
+    "",
+    "To add a video: copy a { } block, paste it in, change id/title/subtitle.",
+    "To remove one: delete its { } block.",
+    "Commas: every block needs a comma after it EXCEPT the last one.",
+    "Check your edit at jsonlint.com before deploying if you are unsure."
+  ],
+  "videos": [
+    {
+      "id": "-8OAHd2nmLI",
+      "title": "Figure It Out - Written by Brendan Mayer",
+      "subtitle": "2022"
+    },
+    {
+      "id": "KOiNBRLCs-E",
+      "title": "Everybody's Talkin - written by Fred Neil (cover)",
+      "subtitle": "2022"
+    },
+    {
+      "id": "GPOpp5hHovM",
+      "title": "Brendan Mayer - Atlantic City by Bruce Springsteen (cover)",
+      "subtitle": "2022"
+    },
+    {
+      "id": "W2GYxiAUgDc",
+      "title": "Brendan Mayer on the Steve Huntington Show",
+      "subtitle": "2021"
+    },
+    {
+      "id": "biUVCa392ck",
+      "title": "Ramble On",
+      "subtitle": "2021"
+    },
+    {
+      "id": "Z7WLa12kfBc",
+      "title": "Brendan Mayer performing \"Something to Say\"",
+      "subtitle": "2021"
+    },
+    {
+      "id": "1lmsmdc1b84",
+      "title": "Brendan Mayer - Best at the Show",
+      "subtitle": "2020"
+    },
+    {
+      "id": "tnA4NzEeIG4",
+      "title": "Brendan Mayer - The American (stripped)",
+      "subtitle": "2020"
+    },
+    {
+      "id": "Naxd2ApgdVg",
+      "title": "The Highwayman (cover) (live) - Brendan Mayer",
+      "subtitle": "2014"
+    },
+    {
+      "id": "8760LEXQj3Q",
+      "title": "Getaway Car (live) - Brendan Mayer",
+      "subtitle": "2014"
+    },
+    {
+      "id": "pIS_rz43jDM",
+      "title": "Brendan Mayer - Love in the Floodplain",
+      "subtitle": "2013"
+    }
+  ]
+}
